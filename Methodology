@@ -2,4 +2,16 @@
 
 ##The Classics
 
-I started this process by looking through the overview and key of the data included in the file. From there I began trying to think of questions that I could reasonably answer with the data I had available to me.
+###Question 1
+I started this process by looking through the overview and key of the data included in the file. From there I began trying to think of questions that I could reasonably answer with the data I had available to me. From there I began formulating my questions and figuring out which data sets I would need to work with to answer them. I decided that the average number of words per book would be an easy question to start with. To figure it out I only needed one column of data, the one with the number of words in each book. From there I was able to add all of the numbers and divide them by 1000, since the overview told me it was a list of 1000 books. This gave me the answer to my first question of what is the average number of words per book.
+
+###Question 2
+I decideed for my second question I would look at the languages that these books were published in. I looked at the unique values in the column with the languages and there weren't very many, only 4 unique values, one of which was abbreviated as enm and I could not Identify what language it belonged to. From there I looked at which languages had the least number of publications.
+
+##Music
+
+###Question 1
+I started my music analysis by looking at the tatums and beats in the songs. I first got an average of tatums between all of the songs, then did the same thing for the beats. I then divided the two numbers I got to figure out about how many tatums there were per beat in each song.
+
+###Question 2
+For the second question for the music data set I decided to look at the popularity and the duration of the songs. i started by finding the average length of each song, then I found the average popularity of an artist. I then divided the two to find the average of how popular an artist was for each second of their song
