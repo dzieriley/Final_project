@@ -1,2 +1,4 @@
-read(classics.cmv)
+import pandas as pd
+music = pd.read_csv("classics.csv")
+music.head
 
