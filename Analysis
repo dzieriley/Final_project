@@ -1,4 +1,33 @@
 import pandas as pd
-music = pd.read_csv("classics.csv")
-music.head
 
+literature = pd.read_csv("classics.csv")
+
+literature['median_words_per_book'] = sum(int(literature['metrics.statistics.words'])[0:1000]) / 1000
+import matplotlib.pyplot as plt
+
+literature.median_words_per_book.plot(kind='hist')
+plt.title('Median Words Per Book')
+plt.xlabel('Words')
+plt.show()
+
+literature.bibliography.languages.values
+
+literature.bibliography.languages.plot(kind='hist')
+plt.title('Publishing Languages')
+plt.xlabel('Language')
+plt.show()
+
+music = pd.read_csv("music.csv")
+music['tatums_per_song'] = music['song.tatums_start'] / 10000
+music['beats_per_song'] = music['song.beats_start'] / 10000
+music['tatums_per_beat'] = music['song.tatums_start'] / music['song.beats_start']
+plt.title('Tatums Per Beat')
+plt.xlabel('Tatums')
+plt.show()
+
+music['heat_per_song'] = music['artist.hotttnesss'] / 10000
+music['length_per_song'] = music['song.duration'] / 10000
+music['heat_per_length'] = music['artist.hotttnesss'] / music['song.duration']
+plt.title('Heat Per Song')
+plt.xlabel('Popularity')
+plt.show()
